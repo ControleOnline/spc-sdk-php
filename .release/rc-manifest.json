@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "rc": 1,
+  "branch": "rc/1.0.1-rc.1",
+  "baseMaster": "d7b2986f11c6b549421cdb9b5125d47f96a246dd",
+  "baseTag": "v1.0.0",
+  "tasks": [
+    1828
+  ],
+  "taskRepository": "ControleOnline/app-community",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/spc-sdk-php": "99c23be36ab89951a31918fe933773680fc65c41"
+  }
+}
